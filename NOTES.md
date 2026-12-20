@@ -1,8 +1,10 @@
-Deckhand 1.1.3
+Deckhand 1.1.4
 
-- Players who are out are now grey and faint, and players who have folded are greyed for the rest of the hand, so you can see at a glance who is still playing.
-- Hold'em: the computer players now raise their good hands before the flop instead of mostly just calling, and no longer go all in by accident when a pot-sized raise is more than they have left.
-- Hold'em: on narrow phones the two seats along the top of a full table no longer cover each other's labels.
-- Shithead and War: a player who is out no longer shows as having the turn at the end of a game.
+- Hold'em: every Fold, Call, Raise and All in bubble now sits on its own player's name plate, so it can't be mistaken for someone else's. Yours sits on your own place.
+- Hold'em: bubbles stay up until the next hand, so you can see what everyone did on every street and at the showdown.
+- Hold'em: when players are all in, the Next hand button finishes the hand at once and shows the winner instead of skipping it.
+- Hold'em: your bet sits in front of your cards, bets are never hidden under the pot, and the table behind the end of a match shows the last hand as it finished.
+- Brag: each player's last move shows on their own place in the players strip.
+- The end card now says "Tournaments won" so it isn't read as hands won.
 
 Installs over the earlier version and keeps everything.
