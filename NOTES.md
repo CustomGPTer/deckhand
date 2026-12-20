@@ -1,10 +1,9 @@
-Deckhand 1.1.4
+Deckhand 1.1.5
 
-- Hold'em: every Fold, Call, Raise and All in bubble now sits on its own player's name plate, so it can't be mistaken for someone else's. Yours sits on your own place.
-- Hold'em: bubbles stay up until the next hand, so you can see what everyone did on every street and at the showdown.
-- Hold'em: when players are all in, the Next hand button finishes the hand at once and shows the winner instead of skipping it.
-- Hold'em: your bet sits in front of your cards, bets are never hidden under the pot, and the table behind the end of a match shows the last hand as it finished.
-- Brag: each player's last move shows on their own place in the players strip.
-- The end card now says "Tournaments won" so it isn't read as hands won.
+- TriPeaks: dragging a card now moves just that card. Before, the cards to its right came along with it and were left stranded beside the face-up pile, and the cards they uncovered never turned over.
+- TriPeaks: the hint now tells you to play a card one higher or lower than the face-up card, instead of Solitaire wording.
+- Solitaire and FreeCell: hints say what the move does, such as playing from the pile or uncovering a card.
+- Sevens: the player with the seven of diamonds now opens with it, as the rules say.
+- Euchre and Contract Bridge: before trumps are chosen the table no longer says "No trump".
 
 Installs over the earlier version and keeps everything.
